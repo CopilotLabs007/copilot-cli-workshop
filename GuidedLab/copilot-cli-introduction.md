@@ -48,7 +48,7 @@ That is exactly where Copilot CLI helps.
 Think of it as a simple choice:
 
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'background': '#f8fbff', 'primaryColor': '#e0f2fe', 'primaryTextColor': '#0f172a', 'primaryBorderColor': '#0f6cbd', 'lineColor': '#0f6cbd', 'secondaryColor': '#dcfce7', 'tertiaryColor': '#fef3c7', 'fontFamily': 'Trebuchet MS, Arial, sans-serif' }}}%%
+%%{init: {"theme": "base", "themeVariables": { "background": "#f8fbff", "primaryColor": "#e0f2fe", "primaryTextColor": "#0f172a", "primaryBorderColor": "#0f6cbd", "lineColor": "#0f6cbd", "secondaryColor": "#dcfce7", "tertiaryColor": "#fef3c7", "fontFamily": "Trebuchet MS, Arial, sans-serif" }}}%%
 flowchart TD
     A[Start with your task] --> B{What are you mainly doing?}
     B -->|Reading, writing, or editing code in files| C[Use GitHub Copilot in VS Code]
